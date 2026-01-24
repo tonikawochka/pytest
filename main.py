@@ -1,1 +1,0 @@
-print("I Use Arch btw.")
