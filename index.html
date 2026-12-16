@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+<div class="PI">
+    <h1>Panel informacyjny</h1>
+    <div class="row">
+        <div class="panel">
+            <h1>IT</h1>
+            <p>Pracownia informatyczna</p>
+        </div>
+        <div class="panel">
+            <h1>12</h1>
+            <p>Numer sali</p>
+        </div>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Warsztaty szkolne</h1>
+    <div class="row baner">
+        <div class="panel">
+            <h1>Warsztaty HTML</h1>
+            <p>Zapisy do piatku</p>
+        </div>
+        <button>Zapisz sie</button>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Paleta graficzna</h1>
+    <div class="row">
+        <div class="panel granat">
+            <h1>Granat</h1>
+            <p>Naglowki</p>
+        </div>
+        <div class="panel fiolet">
+            <h1>Fiolet</h1>
+            <p>Akcenty</p>
+        </div>
+        <div class="panel szary">
+            <h1>Szary</h1>
+            <p>Tlo</p>
+        </div>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Rejestracja</h1>
+    <label class="in">
+        <input type="checkbox" checked>
+        Akceptuje regulamin
+    </label>
+</div>
+
+<div class="PI">
+    <h1>Biblioteka</h1>
+    <div class="row koniec">
+        <label class="grow">
+            Tytul ksiazki
+            <input type="search" placeholder="np. Hobbit">
+        </label>
+        <button>Szukaj</button>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Portal pracowni</h1>
+    <div class="row">
+        <div class="panel menu">
+            <h1>Na skroty</h1>
+            <p>Start - Materialy</p>
+        </div>
+        <div class="panel grow">
+            <h1>Materialy</h1>
+            <p>Pliki do cwiczen</p>
+        </div>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Szkolny plan dnia</h1>
+    <div class="row lekcja">
+        <p class="h">08:00</p>
+        <p>Informatyka</p>
+    </div>
+    <div class="row lekcja mid">
+        <p class="h">09:00</p>
+        <p>Matematyka</p>
+    </div>
+    <div class="row lekcja">
+        <p class="h">10:00</p>
+        <p>Grafika</p>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Rezerwacja</h1>
+    <form class="row koniec">
+        <label>
+            Liczba biletow
+            <input type="number" value="1" min="1" max="5" step="1" required>
+        </label>
+        <button>Rezerwuj</button>
+    </form>
+</div>
+
+<div class="PI">
+    <h1>Wycieczka klasowa</h1>
+    <label>
+        Trasa
+        <select>
+            <option value="" selected>Wybierz trase</option>
+            <optgroup label="Gdansk">
+                <option value="oliwa">Oliwa</option>
+                <option value="glowne">Glowne Miasto</option>
+            </optgroup>
+            <optgroup label="Sopot">
+                <option value="molo">Molo</option>
+                <option value="opera">Opera Lesna</option>
+            </optgroup>
+        </select>
+    </label>
+</div>
+
+<div class="PI">
+    <h1>Panel ucznia</h1>
+    <form>
+        <label>
+            E-mail
+            <input type="email" placeholder="uczen@szkola.pl" required>
+        </label>
+        <label>
+            Haslo
+            <input type="password" placeholder="********" required>
+        </label>
+        <button class="pelny">Zaloguj</button>
+    </form>
+</div>
+
+<div class="PI">
+    <h1>Materialy do lekcji</h1>
+    <div class="row karta">
+        <div>
+            <h1>Karta pracy</h1>
+            <p>PDF - 240 KB</p>
+        </div>
+        <button>Podglad</button>
+    </div>
+    <div class="row karta">
+        <div>
+            <h1>Pliki startowe</h1>
+            <p>ZIP - Wkrotce</p>
+        </div>
+        <button disabled>Pobierz</button>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Miejsce zajec</h1>
+    <div class="row">
+        <label class="in grow">
+            <input type="radio" name="sala" checked>
+            Sala 12
+        </label>
+        <label class="in grow">
+            <input type="radio" name="sala">
+            Sala 18
+        </label>
+        <label class="in grow">
+            <input type="radio" name="sala">
+            Sala 21
+        </label>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Materialy</h1>
+    <div class="row galeria">
+        <div class="panel kafel">
+            <h1>Tekst</h1>
+            <p>01</p>
+        </div>
+        <div class="panel kafel">
+            <h1>Listy</h1>
+            <p>02</p>
+        </div>
+        <div class="panel kafel">
+            <h1>Kolory</h1>
+            <p>03</p>
+        </div>
+        <div class="panel kafel">
+            <h1>Ramki</h1>
+            <p>04</p>
+        </div>
+        <div class="panel kafel">
+            <h1>Flexbox</h1>
+            <p>05</p>
+        </div>
+        <div class="panel kafel">
+            <h1>Formularze</h1>
+            <p>06</p>
+        </div>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Dostawa</h1>
+    <form>
+        <label>
+            Sposob odbioru
+            <select required>
+                <option value="" selected>Wybierz sposob</option>
+                <option value="osobisty">Odbior osobisty</option>
+                <option value="kurier">Kurier</option>
+            </select>
+        </label>
+        <label class="in">
+            <input type="checkbox">
+            Chce powiadomienie e-mail
+        </label>
+        <button>Zatwierdz</button>
+    </form>
+</div>
+
+<div class="PI">
+    <h1>Katalog ksiazek</h1>
+    <form>
+        <div class="row">
+            <label class="grow">
+                Tytul
+                <input type="search" placeholder="np. Hobbit">
+            </label>
+            <label class="grow">
+                Gatunek
+                <select>
+                    <option>Wszystkie</option>
+                    <option>Fantasy</option>
+                    <option>Reportaz</option>
+                </select>
+            </label>
+        </div>
+        <label class="in">
+            <input type="checkbox">
+            Tylko dostepne
+        </label>
+        <div class="row">
+            <button>Filtruj</button>
+            <button type="reset">Wyczysc</button>
+        </div>
+    </form>
+</div>
+
+<div class="PI">
+    <h1>Okno ustawien</h1>
+    <div class="obszar">
+        <div class="okno">
+            <h1>Ustawienia widoku</h1>
+            <p>Zdecyduj, co pokazac</p>
+            <label class="in">
+                <input type="checkbox" checked><span>Pokaz podglad</span>
+            </label>
+            <label class="in">
+                <input type="checkbox"><span>Pokaz szczegoly</span>
+            </label>
+        </div>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Ankieta</h1>
+    <label>
+        Ocen zajecia od 1 do 5
+        <input type="range" min="1" max="5" step="1" value="3">
+    </label>
+    <div class="row skala">
+        <p>1</p>
+        <p>5</p>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Moja nauka</h1>
+    <div class="row skala">
+        <p>HTML</p>
+        <p>80%</p>
+    </div>
+    <div class="tor">
+        <div class="wyp" style="width: 80%"></div>
+    </div>
+    <div class="row skala">
+        <p>CSS</p>
+        <p>60%</p>
+    </div>
+    <div class="tor">
+        <div class="wyp" style="width: 60%"></div>
+    </div>
+    <div class="row skala">
+        <p>Flexbox</p>
+        <p>40%</p>
+    </div>
+    <div class="tor">
+        <div class="wyp" style="width: 40%"></div>
+    </div>
+</div>
+
+<div class="PI">
+    <h1>Notatka z lekcji</h1>
+    <form>
+        <label>
+            Tresc notatki
+            <textarea rows="4" placeholder="Wpisz swoje uwagi"></textarea>
+        </label>
+        <button class="prawo">Zapisz</button>
+    </form>
+</div>
+
+<div class="PI">
+    <div class="row">
+        <div class="panel">
+            <h1>Pracownia informatyczna</h1>
+            <p>Sala 12 - Piatek</p>
+        </div>
+        <div class="panel">
+            <h1>Zapisy</h1>
+            <p>Wybierz temat ponizej</p>
+        </div>
+    </div>
+    <form>
+        <div class="row">
+            <label class="grow">
+                Imie i nazwisko
+                <input type="text" placeholder="np. Ola Nowak" required>
+            </label>
+            <label class="grow">
+                E-mail
+                <input type="email" placeholder="uczen@szkola.pl" required>
+            </label>
+        </div>
+        <div class="row">
+            <label class="grow">
+                Warsztat
+                <select required>
+                    <option value="" selected>Wybierz temat</option>
+                    <option value="html">HTML</option>
+                    <option value="flexbox">Flexbox</option>
+                </select>
+            </label>
+            <label class="grow">
+                Liczba miejsc
+                <input type="number" value="1" min="1" max="3" step="1" required>
+            </label>
+        </div>
+        <div class="row">
+            <label class="in grow">
+                <input type="checkbox" required>
+                Akceptuje regulamin
+            </label>
+            <label class="in grow">
+                <input type="checkbox">
+                Chce newsletter
+            </label>
+        </div>
+        <button>Zapisz mnie</button>
+    </form>
+</div>
+
+</body>
+</html>

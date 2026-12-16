@@ -1,0 +1,217 @@
+body {
+    background-color: aliceblue;
+}
+
+h1 {
+    font-size: 18px;
+    margin: 10px;
+}
+
+p {
+    margin: 0 10px 10px 10px;
+}
+
+.PI {
+    width: 98%;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.panel {
+    flex: 1;
+    border-radius: 20px;
+    background-color: rgb(225, 239, 251);
+    margin: 10px;
+}
+
+.grow {
+    flex: 1;
+}
+
+.baner {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.baner .panel {
+    flex: none;
+    width: 40%;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border-radius: 6px;
+    border-color: blue;
+    padding: 8px 16px;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+button:active {
+    background-color: navy;
+}
+
+button:focus-visible {
+    outline: 3px solid orange;
+}
+
+button:disabled {
+    background-color: lightgray;
+    border-color: gray;
+    color: gray;
+}
+
+.pelny {
+    width: calc(100% - 20px);
+}
+
+.prawo {
+    align-self: flex-end;
+}
+
+input, select, textarea {
+    border: 1px solid gray;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: blue;
+    outline: none;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.in {
+    flex-direction: row;
+    align-items: center;
+}
+
+input[type="checkbox"], input[type="radio"], input[type="range"] {
+    accent-color: blueviolet;
+}
+
+.koniec {
+    align-items: flex-end;
+}
+
+.koniec button {
+    margin: 0 10px 10px 0;
+}
+
+.granat {
+    background-color: navy;
+    color: white;
+}
+
+.fiolet {
+    background-color: blueviolet;
+    color: white;
+}
+
+.szary {
+    background-color: lightgray;
+}
+
+.menu {
+    flex: none;
+    width: 150px;
+    background-color: rgb(225, 215, 250);
+}
+
+.lekcja {
+    background-color: rgb(237, 237, 237);
+    border-radius: 10px;
+    margin: 5px 10px;
+}
+
+.lekcja p {
+    margin: 10px;
+}
+
+.h {
+    width: 70px;
+}
+
+.mid {
+    background-color: lightblue;
+}
+
+.karta {
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(225, 239, 251);
+    border-radius: 20px;
+    margin: 5px 10px;
+}
+
+.galeria {
+    flex-wrap: wrap;
+    width: 480px;
+}
+
+.kafel {
+    flex: none;
+    width: 140px;
+}
+
+.obszar {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(225, 215, 250);
+    border-radius: 10px;
+}
+
+.okno {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+input:checked + span {
+    font-weight: bold;
+    color: blueviolet;
+}
+
+.skala {
+    justify-content: space-between;
+}
+
+.skala p {
+    margin: 10px 10px 5px 10px;
+}
+
+.tor {
+    height: 12px;
+    background-color: rgb(225, 239, 251);
+    border-radius: 6px;
+    margin: 0 10px 10px 10px;
+}
+
+.wyp {
+    height: 12px;
+    background-color: blue;
+    border-radius: 6px;
+}
+
+textarea {
+    resize: vertical;
+}
